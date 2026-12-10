@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#000000">
+<title>BINDU · Drone Show</title>
+<meta name="description" content="A drone light show that ends with BINDU's portrait in the night sky.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:wght@600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23120018%27/%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2714%27 fill=%27%23ffb39a%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="sky" aria-label="Drone show"></canvas>
+
+<!-- Scene 1: "My brain at 2am" code screen -->
+<section id="codeScene" class="hidden" aria-hidden="true">
+  <div class="screenWrap"><div class="screen"><pre id="code"></pre></div><div class="glowBar"></div></div>
+</section>
+
+<!-- Captions -->
+<header id="caption" class="caption hidden">
+  <h1 id="capTitle">My brain at 2am</h1>
+  <p id="capSub">let's do something unnecessary..</p>
+</header>
+
+<!-- Start screen -->
+<main id="start">
+  <div class="startInner">
+    <p class="kicker">a drone show for</p>
+    <h2 class="bigName">BINDU</h2>
+    <button id="startBtn" type="button"><span class="play"></span>Start the show</button>
+    <p class="hint">Turn your sound on &#128266; · best in full screen</p>
+  </div>
+  <p id="loadMsg" class="loadMsg">loading drones…</p>
+</main>
+
+<!-- Controls -->
+<nav id="controls" class="hidden">
+  <button id="btnSound" title="Sound on/off" aria-label="Sound on/off"></button>
+  <button id="btnReplay" title="Replay" aria-label="Replay"></button>
+  <button id="btnFull" title="Full screen" aria-label="Full screen"></button>
+</nav>
+
+<script src="app.js"></script>
+</body>
+</html>
